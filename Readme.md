@@ -1,4 +1,4 @@
-# Paul Golder Data Analytics Idividual Formative assignement
+# Paul Golder Data Analytics Individual Formative assignement
 
 **Data Analytics Idividual Formative assignement** is a jupyter notebook built to meet the requirements for the Individual Formative assignement as part of the Code Institute Data Analytics and AI Boot Camp.
 # ![CI logo](https://codeinstitute.s3.amazonaws.com/fullstack/ci_logo_small.png)
